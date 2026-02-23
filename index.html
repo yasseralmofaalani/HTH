@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الهيكل التنظيمي - شركة دار التقنية الحديثة</title>
+  <meta name="description" content="الهيكل التنظيمي لشركة دار التقنية الحديثة - وكيل ESRI في سوريا">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="HTH.png" alt="شعار شركة دار التقنية الحديثة" class="hero-logo">
+    <div class="hero-badge">🏢 وكيل ESRI المعتمد في سوريا</div>
+    <h1><span>شركة دار التقنية الحديثة</span></h1>
+    <h2>الهيكل التنظيمي للشركة</h2>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">9</div>
+        <div class="stat-label">قطاعات رئيسية</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">5</div>
+        <div class="stat-label">وحدات داعمة</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">+35</div>
+        <div class="stat-label">قسم فرعي</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button class="btn active" onclick="expandAll()">📂 توسيع الكل</button>
+    <button class="btn" onclick="collapseAll()">📁 طي الكل</button>
+    <button class="btn" onclick="window.print()">🖨️ طباعة</button>
+  </div>
+
+  <div class="tree-container">
+
+    <!-- Level 1: CEO -->
+    <div class="section-header">
+      <h3>🔷 المستوى الإداري الأعلى</h3>
+    </div>
+    <div class="org-tree">
+      <div class="level">
+        <div class="card ceo" onclick="highlight(this)">
+          <div class="card-icon">👤</div>
+          <div class="card-title">المدير العام</div>
+          <div class="card-name">م. خالد الأحمد</div>
+          <div class="card-desc">وضع الرؤية الاستراتيجية · الإشراف العام · إدارة العلاقة مع ESRI والشركاء الدوليين</div>
+        </div>
+      </div>
+
+      <div class="tree-line-v"></div>
+
+      <!-- Level 2: Deputy GM -->
+      <div class="level">
+        <div class="card deputy" onclick="highlight(this)">
+          <div class="card-icon">👤</div>
+          <div class="card-title">نائب المدير العام</div>
+          <div class="card-name">م. سامر الحسن</div>
+          <div class="card-desc">متابعة الخطط التشغيلية · التنسيق بين القطاعات · إدارة الأداء المؤسسي</div>
+        </div>
+      </div>
+
+      <div class="tree-line-v"></div>
+    </div>
+
+    <!-- Level 3: Department Directors -->
+    <div class="section-header">
+      <h3>📊 القطاعات الرئيسية</h3>
+    </div>
+    <div class="tree-branch"></div>
+    <div class="level">
+      <div class="card gis" onclick="highlight(this)">
+        <div class="card-icon">🌍</div>
+        <div class="card-title">قطاع نظم المعلومات الجغرافية</div>
+        <div class="card-name">م. لينا الشامي</div>
+      </div>
+      <div class="card dev" onclick="highlight(this)">
+        <div class="card-icon">💻</div>
+        <div class="card-title">قطاع تطوير البرمجيات</div>
+        <div class="card-name">م. عمر القاسم</div>
+      </div>
+      <div class="card lidar" onclick="highlight(this)">
+        <div class="card-icon">📡</div>
+        <div class="card-title">قطاع المسح الليزري والنمذجة 3D</div>
+        <div class="card-name">م. رامي حداد</div>
+      </div>
+      <div class="card equip" onclick="highlight(this)">
+        <div class="card-icon">🖥️</div>
+        <div class="card-title">قطاع التجهيزات والاستيراد</div>
+        <div class="card-name">م. نادر الخطيب</div>
+      </div>
+      <div class="card pmo" onclick="highlight(this)">
+        <div class="card-icon">📋</div>
+        <div class="card-title">مكتب إدارة المشاريع PMO</div>
+        <div class="card-name">م. هالة عبد الله</div>
+      </div>
+      <div class="card finance" onclick="highlight(this)">
+        <div class="card-icon">💰</div>
+        <div class="card-title">القطاع المالي</div>
+        <div class="card-name">أ. ياسر المحمود</div>
+      </div>
+      <div class="card hr" onclick="highlight(this)">
+        <div class="card-icon">👥</div>
+        <div class="card-title">قطاع الموارد البشرية</div>
+        <div class="card-name">أ. ريم العلي</div>
+      </div>
+      <div class="card sales" onclick="highlight(this)">
+        <div class="card-icon">📈</div>
+        <div class="card-title">قطاع التسويق والمبيعات</div>
+        <div class="card-name">أ. طارق الزعبي</div>
+      </div>
+      <div class="card warehouse" onclick="highlight(this)">
+        <div class="card-icon">📦</div>
+        <div class="card-title">قطاع المستودعات واللوجستيات</div>
+        <div class="card-name">أ. فادي النجار</div>
+      </div>
+    </div>
+
+    <!-- Detailed Department Sections -->
+    <div class="section-header">
+      <h3>📂 تفاصيل القطاعات والأقسام</h3>
+    </div>
+
+    <!-- GIS Department -->
+    <div class="dept-section open" id="dept-gis">
+      <div class="dept-header" onclick="toggleDept('dept-gis')">
+        <div class="icon-wrap" style="background:#dbeafe">🌍</div>
+        <div class="info">
+          <h4>قطاع نظم المعلومات الجغرافية (GIS)</h4>
+          <p>م. لينا الشامي — مديرة قطاع GIS</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card blue">
+            <h5>قسم مبيعات منتجات ESRI</h5>
+            <ul>
+              <li>مهندسو مبيعات GIS</li>
+              <li>مسؤولو حسابات العملاء</li>
+              <li>إدارة العقود والرخص</li>
+            </ul>
+          </div>
+          <div class="sub-card cyan">
+            <h5>قسم الدعم الفني والاستشارات</h5>
+            <ul>
+              <li>مهندسو دعم فني</li>
+              <li>مختصو نشر ArcGIS Enterprise</li>
+              <li>خبراء قواعد البيانات الجغرافية</li>
+            </ul>
+          </div>
+          <div class="sub-card purple">
+            <h5>قسم التدريب</h5>
+            <ul>
+              <li>مدربو ArcGIS Desktop & Pro</li>
+              <li>مدربو ArcGIS Enterprise</li>
+              <li>إعداد مناهج تدريبية</li>
+              <li>إدارة الشهادات</li>
+            </ul>
+          </div>
+          <div class="sub-card green">
+            <h5>قسم المشاريع الجغرافية</h5>
+            <ul>
+              <li>مدير مشاريع GIS</li>
+              <li>محللو نظم GIS</li>
+              <li>اختصاصيو Spatial Analysis</li>
+              <li>مطورو WebGIS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Software Development -->
+    <div class="dept-section" id="dept-dev">
+      <div class="dept-header" onclick="toggleDept('dept-dev')">
+        <div class="icon-wrap" style="background:#ede9fe">💻</div>
+        <div class="info">
+          <h4>قطاع تطوير البرمجيات (Software Development)</h4>
+          <p>م. عمر القاسم — المدير التقني CTO</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card purple">
+            <h5>قسم تطوير تطبيقات الويب</h5>
+            <ul>
+              <li>مطورو Frontend (React / Vue)</li>
+              <li>مطورو Backend (Django / Node.js)</li>
+              <li>مطورو APIs</li>
+            </ul>
+          </div>
+          <div class="sub-card pink">
+            <h5>قسم تطبيقات Android</h5>
+            <ul>
+              <li>مطورو Android Native</li>
+              <li>مختصو GIS Mobile Apps</li>
+            </ul>
+          </div>
+          <div class="sub-card blue">
+            <h5>قسم قواعد البيانات</h5>
+            <ul>
+              <li>PostgreSQL / PostGIS DBA</li>
+              <li>مهندس تكامل بيانات</li>
+            </ul>
+          </div>
+          <div class="sub-card cyan">
+            <h5>قسم الجودة وضمان الجودة (QA)</h5>
+            <ul>
+              <li>اختبار الأنظمة</li>
+              <li>اختبار الأداء</li>
+              <li>اختبار الأمان</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LiDAR & 3D -->
+    <div class="dept-section" id="dept-lidar">
+      <div class="dept-header" onclick="toggleDept('dept-lidar')">
+        <div class="icon-wrap" style="background:#d1fae5">📡</div>
+        <div class="info">
+          <h4>قطاع المسح الليزري والنمذجة ثلاثية الأبعاد</h4>
+          <p>م. رامي حداد — مدير التقنيات المكانية المتقدمة</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card green">
+            <h5>قسم أجهزة المسح الليزري (LiDAR)</h5>
+            <ul>
+              <li>مهندسو أجهزة</li>
+              <li>مختصو تشغيل ميداني</li>
+            </ul>
+          </div>
+          <div class="sub-card teal">
+            <h5>قسم معالجة السحابات النقطية</h5>
+            <ul>
+              <li>معالجة بيانات LiDAR</li>
+              <li>تنظيف السحابات النقطية</li>
+              <li>استخراج النماذج</li>
+            </ul>
+          </div>
+          <div class="sub-card blue">
+            <h5>قسم النمذجة ثلاثية الأبعاد</h5>
+            <ul>
+              <li>3D Modeling Specialists</li>
+              <li>BIM & Digital Twin Experts</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Equipment & Import -->
+    <div class="dept-section" id="dept-equip">
+      <div class="dept-header" onclick="toggleDept('dept-equip')">
+        <div class="icon-wrap" style="background:#fef3c7">🖥️</div>
+        <div class="info">
+          <h4>قطاع التجهيزات والاستيراد</h4>
+          <p>م. نادر الخطيب — مدير قطاع التجهيزات</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card orange">
+            <h5>قسم المشتريات المحلية والدولية</h5>
+            <ul>
+              <li>مسؤول استيراد</li>
+              <li>مسؤول علاقات الموردين</li>
+              <li>متابعة الشحن والتخليص الجمركي</li>
+            </ul>
+          </div>
+          <div class="sub-card red">
+            <h5>قسم المبيعات التقنية</h5>
+            <ul>
+              <li>مبيعات حواسيب وخوادم</li>
+              <li>حلول شبكية</li>
+              <li>تجهيزات مساحية</li>
+            </ul>
+          </div>
+          <div class="sub-card teal">
+            <h5>قسم الدعم والصيانة</h5>
+            <ul>
+              <li>صيانة أجهزة</li>
+              <li>تركيب خوادم</li>
+              <li>إدارة الضمان</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PMO -->
+    <div class="dept-section" id="dept-pmo">
+      <div class="dept-header" onclick="toggleDept('dept-pmo')">
+        <div class="icon-wrap" style="background:#e0e7ff">📋</div>
+        <div class="info">
+          <h4>مكتب إدارة المشاريع (PMO)</h4>
+          <p>م. هالة عبد الله — مديرة مكتب إدارة المشاريع</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card indigo">
+            <h5>وظائف PMO</h5>
+            <ul>
+              <li>تخطيط المشاريع</li>
+              <li>إدارة المخاطر</li>
+              <li>متابعة الجدول الزمني</li>
+              <li>تقارير الأداء</li>
+              <li>إدارة الموارد</li>
+            </ul>
+          </div>
+          <div class="sub-card blue">
+            <h5>التنسيق الأفقي</h5>
+            <ul>
+              <li>يعمل بشكل أفقي مع جميع القطاعات</li>
+              <li>إدارة العلاقة بين الفرق</li>
+              <li>ضمان التزام المشاريع بالمعايير</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Finance -->
+    <div class="dept-section" id="dept-finance">
+      <div class="dept-header" onclick="toggleDept('dept-finance')">
+        <div class="icon-wrap" style="background:#d1fae5">💰</div>
+        <div class="info">
+          <h4>القطاع المالي</h4>
+          <p>أ. ياسر المحمود — المدير المالي CFO</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card green">
+            <h5>قسم المحاسبة</h5>
+            <ul>
+              <li>محاسب رئيسي</li>
+              <li>محاسب مشاريع</li>
+              <li>محاسب رواتب</li>
+            </ul>
+          </div>
+          <div class="sub-card teal">
+            <h5>قسم الشؤون المالية</h5>
+            <ul>
+              <li>التدفقات النقدية</li>
+              <li>إعداد الميزانيات</li>
+              <li>التقارير المالية</li>
+            </ul>
+          </div>
+          <div class="sub-card blue">
+            <h5>قسم التدقيق الداخلي</h5>
+            <ul>
+              <li>مراجعة العقود</li>
+              <li>الرقابة المالية</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HR -->
+    <div class="dept-section" id="dept-hr">
+      <div class="dept-header" onclick="toggleDept('dept-hr')">
+        <div class="icon-wrap" style="background:#fce7f3">👥</div>
+        <div class="info">
+          <h4>قطاع الموارد البشرية (HR)</h4>
+          <p>أ. ريم العلي — مديرة الموارد البشرية</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card pink">
+            <h5>التوظيف والاستقطاب</h5>
+            <ul>
+              <li>إعلان الوظائف الشاغرة</li>
+              <li>إجراء المقابلات</li>
+              <li>فلترة المرشحين</li>
+            </ul>
+          </div>
+          <div class="sub-card purple">
+            <h5>التدريب الداخلي وتقييم الأداء</h5>
+            <ul>
+              <li>خطط التدريب السنوية</li>
+              <li>تقييم أداء الموظفين</li>
+              <li>خطط التطوير الوظيفي</li>
+            </ul>
+          </div>
+          <div class="sub-card blue">
+            <h5>شؤون الموظفين</h5>
+            <ul>
+              <li>الرواتب والعقود</li>
+              <li>الإجازات والحضور</li>
+              <li>التأمينات والضمان</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sales & Marketing -->
+    <div class="dept-section" id="dept-sales">
+      <div class="dept-header" onclick="toggleDept('dept-sales')">
+        <div class="icon-wrap" style="background:#fef3c7">📈</div>
+        <div class="info">
+          <h4>قطاع التسويق والمبيعات</h4>
+          <p>أ. طارق الزعبي — مدير التسويق والمبيعات</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card orange">
+            <h5>التسويق الرقمي</h5>
+            <ul>
+              <li>إدارة وسائل التواصل الاجتماعي</li>
+              <li>إعداد المحتوى التسويقي</li>
+              <li>حملات إعلانية رقمية</li>
+            </ul>
+          </div>
+          <div class="sub-card red">
+            <h5>العروض الفنية والمناقصات</h5>
+            <ul>
+              <li>إعداد ملفات المناقصات</li>
+              <li>تقديم العروض الفنية والمالية</li>
+              <li>متابعة نتائج المناقصات</li>
+            </ul>
+          </div>
+          <div class="sub-card green">
+            <h5>العلاقات العامة والعملاء</h5>
+            <ul>
+              <li>إدارة العلاقات العامة</li>
+              <li>حسابات العملاء الاستراتيجيين</li>
+              <li>خدمة ما بعد البيع</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Warehouse -->
+    <div class="dept-section" id="dept-warehouse">
+      <div class="dept-header" onclick="toggleDept('dept-warehouse')">
+        <div class="icon-wrap" style="background:#ccfbf1">📦</div>
+        <div class="info">
+          <h4>قطاع المستودعات واللوجستيات</h4>
+          <p>أ. فادي النجار — مدير المستودعات</p>
+        </div>
+        <div class="arrow">▼</div>
+      </div>
+      <div class="dept-body">
+        <div class="dept-body-inner">
+          <div class="sub-card teal">
+            <h5>العمليات اللوجستية</h5>
+            <ul>
+              <li>استلام البضائع والتحقق</li>
+              <li>الجرد الدوري والسنوي</li>
+              <li>إدارة المخزون</li>
+            </ul>
+          </div>
+          <div class="sub-card green">
+            <h5>التسليم وإدارة الضمانات</h5>
+            <ul>
+              <li>تسليم المعدات للمشاريع</li>
+              <li>إدارة الضمانات</li>
+              <li>متابعة الإرجاع والاستبدال</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Supporting Departments -->
+    <div class="section-header">
+      <h3>🔷 الوحدات الداعمة</h3>
+    </div>
+    <div class="support-bar">
+      <div class="support-chip">⚖️ الشؤون القانونية</div>
+      <div class="support-chip">🔐 أمن المعلومات</div>
+      <div class="support-chip">🌐 العلاقات الدولية</div>
+      <div class="support-chip">✅ إدارة الجودة ISO</div>
+      <div class="support-chip">🔬 الابتكار والبحث والتطوير R&D</div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <img src="HTH.png" alt="HTH">
+    <p>© 2026 شركة دار التقنية الحديثة — جميع الحقوق محفوظة</p>
+    <p style="margin-top:4px;font-size:0.78rem;color:#94a3b8;">وكيل ESRI المعتمد في الجمهورية العربية السورية</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
